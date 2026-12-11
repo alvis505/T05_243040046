@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Inventaris (Tugas 4)",
+      "request": "launch",
+      "mainClass": "T04_243040046.inventaris.Main",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
